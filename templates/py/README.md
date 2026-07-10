@@ -4,7 +4,7 @@ This template contains the files necessary to set up Semantic Release for a Pyth
 
 ## How to use
 
-1. **Copy Files**: Copy the contents of this folder (`.releaserc.json`, `package.json`, and the `pipe` folder) to the root of your Python project.
+1. **Copy Files**: Copy the contents of this folder (`.releaserc.json`, `package.json`, and the `azure-pipelines` folder) to the root of your Python project.
 
 2. **Modify Parameters**:
     Open the copied files and replace the following placeholders with your project-specific values:
@@ -30,7 +30,7 @@ This template contains the files necessary to set up Semantic Release for a Pyth
         }
         ```
 
-    * **`pipe/azure-pipelines-semantic-release.yml`**:
+    * **`azure-pipelines/semantic-release.yml`**:
         * This file is mostly generic. Review the triggers and paths to ensure they match your project structure.
         * The comments mention `{{PYTHON_PKG_DIR}}`, which is for your reference.
 
@@ -38,5 +38,5 @@ This template contains the files necessary to set up Semantic Release for a Pyth
     Run `npm install` to install the semantic-release dependencies.
 
 4. **Configure Pipeline**:
-    * Add the `pipe/azure-pipelines-semantic-release.yml` file to your Azure DevOps pipeline.
+    * Add the `azure-pipelines/semantic-release.yml` file to your Azure DevOps pipeline.
     * Ensure the `Semantic Release` job has the necessary permissions (Git write access) to push tags and update the changelog.

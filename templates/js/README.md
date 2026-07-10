@@ -29,6 +29,6 @@ The template pipelines install and run semantic-release packages at runtime with
 Use the following standard location in this template:
 
 - Pipeline folder: `pipe/`
-- Pipeline file: `pipe/azure-pipelines-semantic-release.yml`
+- Pipeline file: `pipe/azure-semantic-release.yml`
 
 The pipeline file is a generic Azure DevOps template intended to be reusable across JavaScript projects and runs semantic-release packages directly from the pipeline.
