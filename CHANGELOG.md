@@ -1,3 +1,9 @@
+## [1.4.0](https://github.com/franciscosuca/semantic-release-template/compare/v1.3.0...v1.4.0) (2026-07-10)
+
+### Features
+
+* **update Azure DevOps pipeline templates for Python projects:** feat: update Azure DevOps pipeline templates for Python projects ([8b6dc1a](https://github.com/franciscosuca/semantic-release-template/commit/8b6dc1aaf8f2202d6447cb6743332c7dc84c2536))
+
 ## [1.3.0](https://github.com/franciscosuca/semantic-release-template/compare/v1.2.1...v1.3.0) (2026-06-30)
 
 ### Features
