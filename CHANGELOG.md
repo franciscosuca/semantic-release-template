@@ -1,3 +1,9 @@
+## [1.5.0](https://github.com/franciscosuca/semantic-release-template/compare/v1.4.0...v1.5.0) (2026-07-14)
+
+### Features
+
+* **add skill for replacing Semantic Release placeholders in .releaserc.json:** feat: add skill for replacing Semantic Release placeholders in .releaserc.json ([de2aed1](https://github.com/franciscosuca/semantic-release-template/commit/de2aed15b26dc64dee0d1c221602edbf9749ddfc))
+
 ## [1.4.0](https://github.com/franciscosuca/semantic-release-template/compare/v1.3.0...v1.4.0) (2026-07-10)
 
 ### Features
