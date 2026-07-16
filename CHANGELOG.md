@@ -1,3 +1,9 @@
+## [1.6.0](https://github.com/franciscosuca/semantic-release-template/compare/v1.5.0...v1.6.0) (2026-07-16)
+
+### Features
+
+* **add GCP deployment guides for CLI and Console methods, and create .gitignore:** feat: add GCP deployment guides for CLI and Console methods, and create .gitignore ([91a196e](https://github.com/franciscosuca/semantic-release-template/commit/91a196e0a33e1f40b911266f21529f550ad33698))
+
 ## [1.5.0](https://github.com/franciscosuca/semantic-release-template/compare/v1.4.0...v1.5.0) (2026-07-14)
 
 ### Features
